@@ -40,7 +40,7 @@ Aplicação demonstrativa de organização financeira pessoal, com painel, trans
 ### 🌐 Portfólio
 Meu espaço para apresentar minha trajetória, tecnologias e projetos em desenvolvimento.
 
-**[Ver repositório do portfólio](https://github.com/ricardocamargo0/ricardo-camargo-portfolio)**
+**[▶ Acessar portfólio](https://ricardo-camargo-portfolio.vercel.app/)** · **[Ver código-fonte](https://github.com/ricardocamargo0/ricardo-camargo-portfolio)**
 
 ---
 
